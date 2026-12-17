@@ -10,7 +10,9 @@ Site statique de présentation de CJ STORE, dédié aux équipements pour salons
 - `Propostion-Final /style.css` : feuille de style chargée par la page principale.
 - `Page-client /cj_store_site 2.html` : version de page client.
 
-Pour prévisualiser le site, ouvrir `Propostion-Final /cj_store_site.html` dans un navigateur. Le site est statique et ne nécessite pas d’installation.
+Pour prévisualiser le site localement, ouvrir `Propostion-Final /cj_store_site.html` dans un navigateur. Le site est statique et ne nécessite pas d’installation. `index.html` redirige vers cette page et sert de point d’entrée pour GitHub Pages.
+
+Après l’envoi du dépôt sur GitHub, activer Pages dans **Settings → Pages**, puis choisir la branche `main` et le dossier `/ (root)`. Le lien de prévisualisation sera `https://sycelia2789.github.io/cj-store/`.
 
 ## Dossiers
 
