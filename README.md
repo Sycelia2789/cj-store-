@@ -4,7 +4,7 @@
 
 - **Brief :** redorer l'image d'un site web statique pour promouvoir une marque spécialisée dans les solutions pour les salons de coiffure et les projets digitaux.
 - **Contrainte :** utilisation de l'intelligence artificielle.
-- **Logiciels :** Figma, Lovable, Kleap et Visual Studio Code.
+- **Logiciels :** Figma, Lovable, Claude et Visual Studio Code.
 - L'IA a servi de base pour créer un site clair et facile à comprendre.
 
 ## Fichiers du site
@@ -18,7 +18,7 @@ Le site est statique. Pour le voir localement, ouvre `Propostion-Final /cj_store
 
 ## Prévisualisation publique
 
-Après activation de GitHub Pages sur la branche `main` depuis le dossier `/ (root)`, le site sera disponible à l'adresse :
+Après activation de GitHub Pages sur la branche `main` depuis le dossier `/ (docs)`, le site sera disponible à l'adresse :
 
 https://sycelia2789.github.io/cj-store-/
 
